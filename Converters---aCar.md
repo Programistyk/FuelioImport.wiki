@@ -12,7 +12,7 @@
 - Only full backups in ABP format are supported
 - Currently there is no guarantee that imported cost categories will be not replaced by Fuelio. Especially if you already had added your own categories.
 
-### How do I switch fuel unit to litres?
+### How do I switch fuel unit to liters?
 aCar can switch between used units at any time and make conversion of stored data. Go to app settings and change fuel unit, confirm re-calculations and make a standard backup :)
 
 ### How do I obtain backup from aCar free version?
