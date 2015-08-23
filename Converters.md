@@ -1,4 +1,4 @@
 A list of officially available converters:
 
-- [[Motostat|ConvertersMotostat]]
+- [[Motostat|Converters---Motostat]]
 - [[aCar|Converters---aCar]]
