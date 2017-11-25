@@ -8,7 +8,7 @@
 ## Limitations
 - Only liters as fuel unit are supported as for now
 - Only l/100km as consumption unit is supported for now
-- Only first car is imported from backup
+- Cars are numbered by file order, not their `id` attribute
 - Only full backups in ABP format are supported
 - Currently there is no guarantee that imported cost categories will be not replaced by Fuelio. Especially if you already had added your own categories.
 
