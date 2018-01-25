@@ -4,6 +4,7 @@
 - Missed fillups
 - Fuel brand / station address imported as notes
 - Importing services and costs
+- Fuel type
 
 ## Limitations
 - Only liters as fuel unit are supported as for now
@@ -20,4 +21,4 @@ aCar in free version makes monthly backups to your phone memory. These are locat
 
     Phone memory / Zonewalker-acar /aCar-auto-XXXXXX-XXXX.abp
 
-It is also possible to trick application to make such backup without waiting full month. You may change date and time on your phone
+It is also possible to trick application to make such backup without waiting full month. You may change date and time on your phone!
